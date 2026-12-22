@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f5f9;
+  color: #222;
+  padding: 24px 16px;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+header {
+  background: #1f4e79;
+  color: #fff;
+  padding: 18px 24px;
+}
+
+header h1 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+}
+
+nav a {
+  color: #dbeafe;
+  text-decoration: none;
+  padding-bottom: 3px;
+  border-bottom: 2px solid transparent;
+}
+
+nav a.active,
+nav a:hover {
+  color: #fff;
+  border-bottom-color: #fff;
+}
+
+main {
+  padding: 24px;
+}
+
+h2 {
+  margin-bottom: 12px;
+  color: #1f4e79;
+}
+
+p {
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.search-form {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.search-form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px 16px;
+  background: #1f4e79;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #163a5a;
+}
+
+.card {
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+.error {
+  color: #c0392b;
+  font-size: 0.9rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.chip {
+  padding: 6px 12px;
+  background: #e6eff8;
+  color: #1f4e79;
+  border-radius: 16px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  border: none;
+}
+
+.chip:hover {
+  background: #d0e2f5;
+}
